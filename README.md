@@ -1,2 +1,3 @@
-# Gunnerdoh.dev
-Welcome! This is my website.
+~ gunnerdoh.com ~
+
+Last updated Dec. 2, 2026.

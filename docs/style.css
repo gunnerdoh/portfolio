@@ -44,3 +44,10 @@ img {
   width: auto;
   height: auto;   
 }
+
+.roboto-condensed-1 {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
